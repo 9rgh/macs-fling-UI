@@ -1,8 +1,3 @@
---[[
-    Mac's Flinging Script (MTP) - Encoded
-    Key: macxxv
-]]
-
 local encoded = "LS1bWwogICAgTWFjJ3MgRmxpbmdpbmcgU2NyaXB0IChNVFApCiAgICBNdWx0aS1UYXJnZXQgRmxpbmcgKyBXaGl0ZWxpc3QKXV0K" ..
 "Ci0tIFNlcnZpY2VzCmxvY2FsIFBsYXllcnMgPSBnYW1lOkdldFNlcnZpY2UoIlBsYXllcnMiKQpsb2NhbCBSdW5TZXJ2aWNlID0g" ..
 "Z2FtZTpHZXRTZXJ2aWNlKCJSdW5TZXJ2aWNlIikKbG9jYWwgVHdlZW5TZXJ2aWNlID0gZ2FtZTpHZXRTZXJ2aWNlKCJUd2VlblNl" ..
